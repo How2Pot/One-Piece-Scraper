@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:58:08Z",
+  "generated_at": "2026-11-29T19:11:20Z",
   "card_count": 3474,
   "sets": [
     "EB-01",
@@ -16814,7 +16814,9 @@
       "category": "Event",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST14-016_p1.png"
+      "image_url": "data/images/ST14-016_p1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST14-016_r1",
@@ -16824,7 +16826,9 @@
       "category": "Event",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST14-016_r1.png"
+      "image_url": "data/images/ST14-016_r1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST14-017_p1",
@@ -16834,7 +16838,9 @@
       "category": "Stage",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST14-017_p1.png"
+      "image_url": "data/images/ST14-017_p1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST14-017_r1",
@@ -16844,7 +16850,9 @@
       "category": "Stage",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST14-017_r1.png"
+      "image_url": "data/images/ST14-017_r1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST15-002_p2",
@@ -16854,7 +16862,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST15-002_p2.png"
+      "image_url": "data/images/ST15-002_p2.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST15-002_r1",
@@ -16864,7 +16874,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST15-002_r1.png"
+      "image_url": "data/images/ST15-002_r1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST16-003_p1",
@@ -16874,7 +16886,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST16-003_p1.png"
+      "image_url": "data/images/ST16-003_p1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST16-003_r1",
@@ -16884,7 +16898,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST16-003_r1.png"
+      "image_url": "data/images/ST16-003_r1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST16-004_p2",
@@ -16894,7 +16910,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST16-004_p2.png"
+      "image_url": "data/images/ST16-004_p2.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST16-004_r1",
@@ -16904,7 +16922,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST16-004_r1.png"
+      "image_url": "data/images/ST16-004_r1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST16-005_p1",
@@ -16914,7 +16934,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST16-005_p1.png"
+      "image_url": "data/images/ST16-005_p1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST16-005_r1",
@@ -16924,7 +16946,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST16-005_r1.png"
+      "image_url": "data/images/ST16-005_r1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST17-002_p1",
@@ -16934,7 +16958,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST17-002_p1.png"
+      "image_url": "data/images/ST17-002_p1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST17-002_r1",
@@ -16944,7 +16970,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST17-002_r1.png"
+      "image_url": "data/images/ST17-002_r1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST17-003_p3",
@@ -16954,7 +16982,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST17-003_p3.png"
+      "image_url": "data/images/ST17-003_p3.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST17-003_r1",
@@ -16964,7 +16994,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST17-003_r1.png"
+      "image_url": "data/images/ST17-003_r1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST17-005_p1",
@@ -16974,7 +17006,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST17-005_p1.png"
+      "image_url": "data/images/ST17-005_p1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST17-005_r1",
@@ -16984,7 +17018,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST17-005_r1.png"
+      "image_url": "data/images/ST17-005_r1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST18-001_p2",
@@ -16994,7 +17030,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST18-001_p2.png"
+      "image_url": "data/images/ST18-001_p2.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST18-001_p3",
@@ -17004,7 +17042,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST18-001_p3.png"
+      "image_url": "data/images/ST18-001_p3.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST18-001_r1",
@@ -17014,7 +17054,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST18-001_r1.png"
+      "image_url": "data/images/ST18-001_r1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST18-002_p1",
@@ -17024,7 +17066,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST18-002_p1.png"
+      "image_url": "data/images/ST18-002_p1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST18-002_r1",
@@ -17034,7 +17078,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST18-002_r1.png"
+      "image_url": "data/images/ST18-002_r1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST18-003_p2",
@@ -17044,7 +17090,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST18-003_p2.png"
+      "image_url": "data/images/ST18-003_p2.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST18-003_r1",
@@ -17054,7 +17102,9 @@
       "category": "Character",
       "set_label": "PRB-02",
       "set_id": "PRB-02",
-      "image_url": "data/images/ST18-003_r1.png"
+      "image_url": "data/images/ST18-003_r1.png",
+      "market_price": null,
+      "tcgplayer_url": null
     },
     {
       "id": "ST19-002_p3",
